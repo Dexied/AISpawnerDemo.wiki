@@ -31,3 +31,12 @@
 * Specify in **DetectActorClassess** all classes to which the spawner will react!
 
 ![image](https://user-images.githubusercontent.com/33525453/219952033-858041ee-de45-4145-afda-ebbce44cf126.png)
+
+![line](https://user-images.githubusercontent.com/33525453/219908053-d6eb752a-dde7-42a1-be02-fa9f1253288f.png)
+
+* MakeDespawnCheckNearAI - If enabled, an additional check will be called near each AI in the DespawnCheckRadius radius in order for the AIs to be destroyed. If at least one of the DetectActorClassess classes is in this radius, the AI will not be destroyed. This is necessary so that the AIs can live even after they leave the spawner area.
+
+* **DespawnInterval** - the frequency of checking for the destruction of all AI. Do not make this value too small. Usually this value is between 10 and 100.
+
+![image](https://user-images.githubusercontent.com/33525453/219952136-ed947fa3-5856-4d5c-ad72-f9756c276d14.png)
+
