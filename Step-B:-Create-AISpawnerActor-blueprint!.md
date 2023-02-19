@@ -2,10 +2,27 @@
 
 ![image](https://user-images.githubusercontent.com/33525453/219907968-3eed6862-2c5d-4dd8-aae4-ad491cc0c049.png)
 
+![line](https://user-images.githubusercontent.com/33525453/219908053-d6eb752a-dde7-42a1-be02-fa9f1253288f.png)
+
 * In the window that appears, find **AISpawnerActor**, then **Select** it.
 
 ![image](https://user-images.githubusercontent.com/33525453/219908000-36bb7782-203a-4f16-8c0e-6520d7f72d08.png)
 
+![line](https://user-images.githubusercontent.com/33525453/219908053-d6eb752a-dde7-42a1-be02-fa9f1253288f.png)
+
 * Name it whatever you want. I'll call it **BP_AISpawnerActor**
 
 ![image](https://user-images.githubusercontent.com/33525453/219908030-5696fd83-da7f-4e2a-92c9-0207502088c3.png)
+
+![line](https://user-images.githubusercontent.com/33525453/219908053-d6eb752a-dde7-42a1-be02-fa9f1253288f.png)
+
+* Now drag and drop the **BP_AISpawnerActor** to the level
+
+![image](https://user-images.githubusercontent.com/33525453/219908095-0109f363-c860-47b9-8267-9671b675c73e.png)
+
+![line](https://user-images.githubusercontent.com/33525453/219908053-d6eb752a-dde7-42a1-be02-fa9f1253288f.png)
+
+* On the right side of the **Details** panel you will see the **BP_AISpawnerActor** settings, which you can use to adjust the spawning of your AIs 
+
+![image](https://user-images.githubusercontent.com/33525453/219908117-c4e108ac-edc7-4cab-abe8-8e32c8ce5817.png)
+
