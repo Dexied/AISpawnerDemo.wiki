@@ -53,3 +53,28 @@ It is desirable to create a separate AISpawnerObject for each AI if their data i
 
 ![image](https://user-images.githubusercontent.com/33525453/219950297-37ff6399-c099-4516-af38-7ac02c6126ee.png)
 
+![line](https://user-images.githubusercontent.com/33525453/219949538-4f185dc8-8b5c-406d-9689-019c3d6ac578.png)
+
+* Now inside your AISpawnerObject you can override several Events.
+
+![image](https://user-images.githubusercontent.com/33525453/219950550-14cebc10-5626-4cd1-85ec-29a0b862fd69.png)
+
+![line](https://user-images.githubusercontent.com/33525453/219949538-4f185dc8-8b5c-406d-9689-019c3d6ac578.png)
+
+* NativeOnAILoad - called when the AI is loaded. This Event is called before BeginPlay of your AI, so this is a great place to set all the values from AISpawnerObject to your AICharacter. Your AI is not yet spawned in the world, so only set values during this event.
+
+![image](https://user-images.githubusercontent.com/33525453/219950616-108876c2-2bd1-4b14-835f-f1a220e07b3d.png)
+
+![line](https://user-images.githubusercontent.com/33525453/219949538-4f185dc8-8b5c-406d-9689-019c3d6ac578.png)
+
+* NativeOnAISpawned - called when AI has already appeared in the world. AIActor is valid at this time.
+
+![image](https://user-images.githubusercontent.com/33525453/219950697-41964878-a6d1-4012-ab19-72738958dba5.png)
+
+![line](https://user-images.githubusercontent.com/33525453/219949538-4f185dc8-8b5c-406d-9689-019c3d6ac578.png)
+
+* NativeOnAISave - called to save your AI Character data. The AI Actor is valid at this time, so you can take data from it and save it to your AISpawnerObject.
+
+![image](https://user-images.githubusercontent.com/33525453/219950896-9d7a452f-40ef-447c-94a8-4f392e4808ba.png)
+
+
