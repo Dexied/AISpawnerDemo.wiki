@@ -26,3 +26,8 @@
 
 ![image](https://user-images.githubusercontent.com/33525453/219908117-c4e108ac-edc7-4cab-abe8-8e32c8ce5817.png)
 
+![line](https://user-images.githubusercontent.com/33525453/219908053-d6eb752a-dde7-42a1-be02-fa9f1253288f.png)
+
+* Specify in **DetectActorClassess** all classes to which the spawner will react!
+
+![image](https://user-images.githubusercontent.com/33525453/219952033-858041ee-de45-4145-afda-ebbce44cf126.png)
