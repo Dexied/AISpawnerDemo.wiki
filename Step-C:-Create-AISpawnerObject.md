@@ -77,47 +77,47 @@ It is desirable to create a separate AISpawnerObject for each AI if their data i
 ***
 
 
-* NativeOnAILoad - called when the AI is loaded. This Event is called before BeginPlay of your AI, so this is a great place to set all the values from AISpawnerObject to your AICharacter. Your AI is not yet spawned in the world, so only set values during this event.
+* NativeOnPreSpawnAI - called when the AI is loaded. This Event is called before BeginPlay of your AI, so this is a great place to set all the values from AISpawnerObject to your AICharacter. Your AI is not yet spawned in the world, so only set values during this event.
 
-![image](https://user-images.githubusercontent.com/33525453/219950616-108876c2-2bd1-4b14-835f-f1a220e07b3d.png)
-
-
-***
-
-
-* NativeOnAISpawned - called when AI has already appeared in the world. AIActor is valid at this time.
-
-![image](https://user-images.githubusercontent.com/33525453/219950697-41964878-a6d1-4012-ab19-72738958dba5.png)
+![image](https://github.com/user-attachments/assets/fdc9905d-efee-4bcd-86cf-c205691b41c5)
 
 
 ***
 
+* NativeOnSpawnAI - called when AI has already appeared in the world. AIActor is valid at this time, and BeginPlay in Spawned AI Actor already called.
 
-* NativeOnAISave - called to save your AI Character data. The AI Actor is valid at this time, so you can take data from it and save it to your AISpawnerObject.
-
-![image](https://user-images.githubusercontent.com/33525453/219950896-9d7a452f-40ef-447c-94a8-4f392e4808ba.png)
-
+![image](https://github.com/user-attachments/assets/50d878e3-b941-4602-ab20-a15ab34816e2)
 
 ***
 
 
-* NativeTick is a normal Tick inside your AISpawnerObject, usually used to regulate the respawn of your AICharacter after it has died. But you can think of another purpose for it. 
+* NativeOnDespawnAI - called to save your AI Character data. The AI Actor is valid at this time, so you can take data from it and save it to your AISpawnerObject. Also you can activate a tick at this time, for example if your AI died we will run a tick that handles the respawn time so that your AI can spawn again in the future!
 
-* By default, NativeTick is disabled. To enable it you must override the NativeIsTickable function.
-
-![image](https://user-images.githubusercontent.com/33525453/219951123-92cc4b43-8fdd-4d90-b713-415b4ef06a0d.png)
+![image](https://github.com/user-attachments/assets/5763eb9c-d28d-4a3c-a2df-faace5708541)
 
 
 ***
 
+* NativeTick - is called in the game thread! It can be enabled with EnableTick function (or EnableTickAsync in multithreading). It can also be disabled with DisableTick (or DisableTickAsync in multithreading)!
 
-* NativeIsTickable - with this function you can define when NativeTick will work. By default, NativeTick is disabled. 
+![image](https://github.com/user-attachments/assets/1bae1fbf-59cf-4f49-ac68-037a1df82ef2)
 
-* As an example, I made NativeTick work when the AI is not spawn in AISpawnerActor and when the AI died in AISpawnerObject
 
-![image](https://user-images.githubusercontent.com/33525453/219951181-aa29e286-b5d8-49d6-bf35-a0f53393976e.png)
+* NativeTickAnyThread - is called in multithreading! It can be enabled with EnableTickAnyThread (or EnableTickAnyThreadAsync in a multithread). It can also be disabled using the DisableTickAnyThread function (or DisableTickAnyThreadAsync in multithreading)!
 
-![image](https://user-images.githubusercontent.com/33525453/219951191-3df442c5-24c6-4922-a6bc-691c2c134383.png)
+![image](https://github.com/user-attachments/assets/ab5066f3-28d0-4cf9-93d0-1401eeaebc08)
+
+
+You can call AsyncGameThreadEvent to call your Event in GameThread from a multithreaded tick:
+
+![image](https://github.com/user-attachments/assets/8604629d-a292-43c6-8b1a-83b80696c104)
+
+
+***
+
+* Tick and TickAnyThread are disabled by default. To enable them, you need to call EnableTick/EnableTickAnyThread functions! You can also use EnableTickAsync/EnableTickAnyThreadAsync functions in multithreading! 
+
+![image](https://github.com/user-attachments/assets/135f0677-a955-4340-908b-06d491cc6ad0)
 
 
 ***
