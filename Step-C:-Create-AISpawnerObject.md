@@ -62,10 +62,16 @@ It is desirable to create a separate AISpawnerObject for each AI if their data i
 
 ***
 
-
 * Now inside your AISpawnerObject you can override several Events.
 
-![image](https://user-images.githubusercontent.com/33525453/219950550-14cebc10-5626-4cd1-85ec-29a0b862fd69.png)
+*** Example With Any Thread Tick (multithreaded):
+
+![image](https://github.com/user-attachments/assets/1444325e-8843-4f45-8cbe-b41beb73a067)
+
+
+*** Example with Game Thread Tick:
+
+![image](https://github.com/user-attachments/assets/06ad6908-102d-4515-a63f-6b35032b22e4)
 
 
 ***
