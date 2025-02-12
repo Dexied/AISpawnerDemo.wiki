@@ -30,6 +30,9 @@ Let's open the Blueprint of our AI. In my case it is **BP_RedAICharacter**
 
 * Inside your AI, you can call the DespawnAI function from the AISpawnerActor variable. This function will automatically call NativeOnDespawnAI and save the data.
 
+![image](https://github.com/user-attachments/assets/e51da8f4-1757-43a1-8d31-a67461b2bf7e)
+
+
 ![image](https://github.com/user-attachments/assets/b4bd9d65-2261-4ae1-a3a6-b6bece12e4ff)
 
 
