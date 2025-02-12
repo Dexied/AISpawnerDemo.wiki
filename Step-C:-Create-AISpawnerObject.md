@@ -145,23 +145,22 @@ Great, we're done setting up our AISpawnerObject, now let's specify it in our AI
 
 ![image](https://user-images.githubusercontent.com/33525453/219951532-abd943d8-934c-4d8a-9965-5f2e845b1160.png)
 
-![image](https://user-images.githubusercontent.com/33525453/219951586-ba6e06d9-2871-4bd5-92b1-0d87df422090.png)
+![image](https://github.com/user-attachments/assets/b7586b4a-6e8a-4d96-be1c-52fa23ec1f2f)
 
-![line](https://user-images.githubusercontent.com/33525453/219949538-4f185dc8-8b5c-406d-9689-019c3d6ac578.png)
+***
 
 * In the BP_AISpawnerActor settings, find AISpawnerObjects and add the item.
 
-![image](https://user-images.githubusercontent.com/33525453/219951670-55cfa0aa-d857-4fb4-90e8-0c64bd067ae6.png)
+![image](https://github.com/user-attachments/assets/bf113895-baa9-44b2-97d1-ebd7573fd931)
 
-![image](https://user-images.githubusercontent.com/33525453/219951703-297abfc5-44f1-4066-a91e-1e2dcc281abb.png)
+![image](https://github.com/user-attachments/assets/1336c376-ef60-4091-9de0-d062f275ef87)
 
-![image](https://user-images.githubusercontent.com/33525453/219951727-f6a97568-e607-47fb-b500-26a5ade27474.png)
+As you'll notice, you can now specify your AI's default settings here, and you can also specify a SpawnPointActor! If SpawnPointActor is empty, the AI will automatically find a random spawn point within the SpawnRadius!
 
-![line](https://user-images.githubusercontent.com/33525453/219949538-4f185dc8-8b5c-406d-9689-019c3d6ac578.png)
+***
 
-By default, your AI will automatically look for a spawn point within the SpawnRadius. To do this, you need to add a NavMesh to the level. But if you want to specify a specific spawn point for your AI, you can add SpawnTag and SpawnTransform. 
+* bUseRandomNavPointInRadius - If this option is enabled, navigation will be used to generate a random point to spawn! If disabled, will be generated spawn point with random X and Y in SphereRadius!
 
-![1s](https://user-images.githubusercontent.com/33525453/219951978-102f80ce-cf9e-4b0f-a11e-0376fa54872d.png)
+![image](https://github.com/user-attachments/assets/afeac41c-e164-46c9-bc4d-25f60b5e1a12)
 
-![line](https://user-images.githubusercontent.com/33525453/219949538-4f185dc8-8b5c-406d-9689-019c3d6ac578.png)
 
