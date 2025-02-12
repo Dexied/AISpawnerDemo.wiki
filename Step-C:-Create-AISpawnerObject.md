@@ -39,7 +39,8 @@ It is desirable to create a separate AISpawnerObject for each AI if their data i
 
 * Now click on **ClassDefaults**, there we can find all the settings for our **AISpawnerObject**. After clicking on **ClassDefaults**, you will see the settings in the **Details** panel
 
-![image](https://user-images.githubusercontent.com/33525453/219950167-a684d25e-e4cb-416f-a6cd-10556d932882.png)
+![image](https://github.com/user-attachments/assets/c2c74a88-0440-404c-9aae-a915096892f7)
+
 
 ![image](https://user-images.githubusercontent.com/33525453/219950206-7af48be5-2a89-4e30-b24f-ce9dff141895.png)
 
