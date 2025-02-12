@@ -90,10 +90,16 @@ It is desirable to create a separate AISpawnerObject for each AI if their data i
 
 ***
 
-
 * NativeOnDespawnAI - called to save your AI Character data. The AI Actor is valid at this time, so you can take data from it and save it to your AISpawnerObject. Also you can activate a tick at this time, for example if your AI died we will run a tick that handles the respawn time so that your AI can spawn again in the future!
 
 ![image](https://github.com/user-attachments/assets/5763eb9c-d28d-4a3c-a2df-faace5708541)
+
+
+***
+
+* NativeBeginPlay/NativeEndPlay - are called together with AISpawnerActor BeginPlay and EndPlay!
+
+![image](https://github.com/user-attachments/assets/d71bb42a-73b6-4c46-a86c-9d47478cae3a)
 
 
 ***
@@ -102,6 +108,8 @@ It is desirable to create a separate AISpawnerObject for each AI if their data i
 
 ![image](https://github.com/user-attachments/assets/1bae1fbf-59cf-4f49-ac68-037a1df82ef2)
 
+
+***
 
 * NativeTickAnyThread - is called in multithreading! It can be enabled with EnableTickAnyThread (or EnableTickAnyThreadAsync in a multithread). It can also be disabled using the DisableTickAnyThread function (or DisableTickAnyThreadAsync in multithreading)!
 
@@ -112,16 +120,13 @@ You can call AsyncGameThreadEvent to call your Event in GameThread from a multit
 
 ![image](https://github.com/user-attachments/assets/8604629d-a292-43c6-8b1a-83b80696c104)
 
-
 ***
 
 * Tick and TickAnyThread are disabled by default. To enable them, you need to call EnableTick/EnableTickAnyThread functions! You can also use EnableTickAsync/EnableTickAnyThreadAsync functions in multithreading! 
 
 ![image](https://github.com/user-attachments/assets/135f0677-a955-4340-908b-06d491cc6ad0)
 
-
 ***
-
 
 There is also the IsReadyToSpawn function, which you can use to determine whether your AI will be spawned or not.
 
