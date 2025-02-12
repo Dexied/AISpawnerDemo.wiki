@@ -53,11 +53,11 @@ It is desirable to create a separate AISpawnerObject for each AI if their data i
 
 * Specify in the **AIActorClass** of your AI Character.
 
-* Also specify the **SpawnTransformTag**, in my case I specify **RedAI**
-
 * Also specify in **AIHeight** the height of your **AI Character**. 
 
-![image](https://user-images.githubusercontent.com/33525453/219950297-37ff6399-c099-4516-af38-7ac02c6126ee.png)
+* SpawnPointActor - This can be specified in the AISpawnerActor, after you select your AISpawnerObject! You need this to specify a separate spawn point for your AI! Normally this is not required as the spawn points are generated randomly in the navigation area!
+
+![image](https://github.com/user-attachments/assets/630ecfea-957a-4e05-9920-6c48c037f987)
 
 
 ***
